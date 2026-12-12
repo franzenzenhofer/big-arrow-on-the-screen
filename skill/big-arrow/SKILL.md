@@ -1,6 +1,6 @@
 ---
 name: big-arrow
-description: "Point at something on the human's macOS screen with a big arrow and a sign (\"Franz, click HERE\"), and hand over values, secrets and questions on a floating cue card, using the bigarrow CLI. Use whenever the human has to look at, click, type into or choose a specific spot, button, field, window, tab or menu: show me where, point to it, which button, where do I click, zeig mir wo, guide me through this UI, the human must approve or sign something, or you need the human's hand and they may not be looking at the terminal; also to hand over credentials, a password, token, 2FA code, IBAN or command to paste, or to ask the human a question or a choice while they are away from the terminal. Mandatory when it is time-critical: a code that expires, a login or payment page that times out, a build waiting on the human."
+description: Point at a spot on Franz's macOS screen with a big arrow and sign, or hand over secrets and questions on a cue card (bigarrow CLI). Use when the human must click, approve, sign, enter 2FA, or is away; mandatory when time-critical.
 license: MIT
 allowed-tools: Bash(bigarrow:*)
 metadata:
